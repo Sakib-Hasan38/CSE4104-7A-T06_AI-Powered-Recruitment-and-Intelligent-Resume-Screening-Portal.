@@ -1,3 +1,21 @@
+##Project Info
+
+| | |
+|---|---|
+| **Team Name** | CSE4104-7A-T06 |
+| **Course** | CSE 4104 – Software Development III |
+| **Department** | Computer Science & Engineering |
+| **Institution** | Northern University of Business & Technology, Khulna |
+| **Course Teacher** | Md. Riaz Mahmud, Assistant Professor |
+
+### Team Members
+
+| No. | Name | Student ID | Role |
+|---|---|---|---|
+| 01 | Sakib Hasan (Team Leader) | 11230321522 | Team Leader, Project Coordinator, QA & AI Integration |
+| 02 | Ayan Das | 11230321280 | Frontend & UI Developer |
+| 03 | MST. Setara Khatun | 11230321387 | Backend Developer |
+
 # AI-Powered Recruitment and Intelligent Resume Screening Portal
 
 A centralized, web-based recruitment platform with separate workspaces for **Admins**, **Recruiters**, and **Candidates**, combined with machine-learning-based resume screening. Final hiring decisions always remain under human control.
