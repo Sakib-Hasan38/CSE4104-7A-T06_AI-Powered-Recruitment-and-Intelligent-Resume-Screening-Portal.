@@ -9,4 +9,5 @@
 * 📊 [Use Case Diagram](./diagram/CSE4104-7A-T06_UseCaseDiagram.pdf)
 * 🗂️ [ER Diagram](./diagram/CSE4104-7A-T06_ERDiagram.pdf)
 * 🏗️ [Architecture Diagram](./diagram/CSE4104-7A-T06_Architecture_Diagram.pdf)
+*  📑 [Fronted_Development_plan](./docs/CSE4104-7A-T06_DevelopmentPlan.pdf)
 
