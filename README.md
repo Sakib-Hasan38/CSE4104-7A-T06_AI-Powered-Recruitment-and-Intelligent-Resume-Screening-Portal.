@@ -184,9 +184,12 @@ The project is first developed and tested in a local development environment. Su
 
 ```bash
 # Clone the repository
-git clone https://github.com/Sakib-Hasan38/.git
-cd <CSE4104-7A-T06_AI-Powered-Recruitment-and-Intelligent-Resume-Screening-Portal.>
+git clone https://github.com
+
+# Navigate into the project directory
+cd CSE4104-7A-T06_AI-Powered-Recruitment-and-Intelligent-Resume-Screening-Portal
 ```
+
 
 ## Project Info
 
