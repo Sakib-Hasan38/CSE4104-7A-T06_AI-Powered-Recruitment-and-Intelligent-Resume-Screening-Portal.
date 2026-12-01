@@ -182,12 +182,14 @@ The project is first developed and tested in a local development environment. Su
 
 > Setup instructions will be added as development progresses.
 
+🔗 **Repository Link:** [https://github.com](https://github.com)
+
 ```bash
 # Clone the repository
-git clone https://github.com
+git clone https://github.com.git
 
 # Navigate into the project directory
-cd CSE4104-7A-T06_AI-Powered-Recruitment-and-Intelligent-Resume-Screening-Portal
+cd CSE4104-7A-T06_AI-Powered-Recruitment-and-Intelligent-Resume-Screening-Portal.
 ```
 
 
